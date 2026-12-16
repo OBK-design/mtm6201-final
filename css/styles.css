@@ -483,3 +483,543 @@ a {
 .donate-bone:hover {
   transform: scale(1.05);
 }
+
+/* =========================================================
+   7. HOME — HERO
+   ========================================================= */
+.hero {
+  background-color: var(--cream);
+  padding-block: 26px 20px;
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.hero__media img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero__text h1 {
+  font-size: 2.5rem;
+  max-width: 13ch;
+}
+
+.hero__text p {
+  font-size: 1.25rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+
+/* =========================================================
+   8. HOME — QUICK SEARCH
+   ========================================================= */
+.quick-search {
+  background-color: var(--blue);
+  color: var(--white);
+  padding-block: 32px;
+}
+
+.quick-search h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.quick-search__row {
+  display: grid;
+  gap: 16px;
+}
+
+/* Form fields */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.select,
+.input {
+  width: 100%;
+  min-height: 47px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-sm);
+  background-color: var(--white);
+  color: var(--ink);
+  font-size: 0.9375rem;
+}
+
+.select {
+  appearance: none;
+  padding-right: 42px;
+  background-image: url("../images/icons/chevron-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 20px;
+}
+
+.quick-search .select {
+  border-color: var(--white);
+  color: #555555;
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   9. HOME — IMPACT
+   ========================================================= */
+.impact {
+  background-color: var(--blue);
+  color: var(--white);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.impact .section-heading p {
+  color: var(--white);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px 8px;
+  margin-block: 24px;
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.stat__number {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #e6e6e6;
+}
+
+.stat__label {
+  font-size: 0.9375rem;
+}
+
+
+/* =========================================================
+   10. HOME — WAYS TO HELP
+   ========================================================= */
+.help-grid {
+  display: grid;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+}
+
+.info-card {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--white);
+}
+
+.info-card > img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.info-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.info-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.info-card p {
+  font-size: 0.9375rem;
+  color: var(--text-soft);
+}
+
+
+/* =========================================================
+   11. HOME — SUCCESS STORY
+   ========================================================= */
+.success {
+  display: grid;
+  gap: 24px;
+}
+
+.success__media img {
+  width: 100%;
+  height: 287px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: var(--radius);
+}
+
+.success__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.success__label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--orange-dark);
+}
+
+.success blockquote p {
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.18;
+}
+
+.success blockquote footer {
+  margin-top: 16px;
+  color: var(--text-muted);
+}
+
+
+
+/* =========================================================
+   12. PAWS DECORATION (decorative)
+   ========================================================= */
+.paws {
+  width: 62px;
+  height: 56px;
+  margin-left: auto;
+  background: url("../images/icons/paws-orange.svg") center / contain no-repeat;
+}
+
+.paws--white {
+  background-image: url("../images/icons/paws-white.svg");
+}
+
+.paws--blue {
+  background-image: url("../images/icons/paws-blue.svg");
+}
+
+.paws-strip {
+  background-color: var(--grey-bg);
+  padding-bottom: 8px;
+}
+
+
+
+
+
+
+
+
+
+/* =========================================================
+    BREAKPOINT — 576px (large phones)
+   ========================================================= */
+@media (min-width: 576px) {
+  .hero__media img {
+    height: 320px;
+  }
+
+  .help-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer__links {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+/* =========================================================
+    BREAKPOINT — 768px (tablet)
+
+   ========================================================= */
+@media (min-width: 768px) {
+  :root {
+    --gutter: 80px;
+    --section-y: 72px;
+    --header-h: 69px;
+  }
+
+  .site-header__inner {
+    padding-inline: 20px;
+    max-width: none;
+  }
+
+  /* Hero */
+  .hero__media img {
+    height: 526px;
+  }
+
+  .hero__text h1 {
+    font-size: 3.75rem;
+  }
+
+  .quick-search__row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .section-heading h2 {
+    font-size: 2.25rem;
+  }
+
+  .stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Ways to help */
+  .help-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 340px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .help-grid > li {
+    scroll-snap-align: start;
+  }
+
+  .success {
+    grid-template-columns: 306fr 304fr;
+    align-items: center;
+    gap: 64px;
+  }
+
+  .success__media img {
+    height: 287px;
+  }
+
+  /* Adopt filters */
+  .filters__groups {
+    grid-template-columns: repeat(4, auto);
+  }
+
+  .filters .btn--orange {
+    width: auto;
+    justify-self: start;
+  }
+
+  /* Profile gallery — positions tablet/desktop */
+  .pet-gallery {
+    aspect-ratio: 732 / 580;
+    max-width: 732px;
+  }
+
+  .pet-gallery .toe-1 { --x: 0%;    --y: 33.4%; --size: 26.1%; }
+  .pet-gallery .toe-2 { --x: 21.9%; --y: 6.7%;  --size: 26.1%; }
+  .pet-gallery .toe-3 { --x: 54.5%; --y: 7.1%;  --size: 26.1%; }
+  .pet-gallery .toe-4 { --x: 73.9%; --y: 37.9%; --size: 26.1%; }
+  .pet-gallery .pad   { --x: 26.1%; --y: 39.5%; --size: 48%; }
+
+  .pet-info h1 {
+    font-size: 3.25rem;
+  }
+
+  .pet-actions .btn {
+    padding-inline: 24px;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr auto;
+    gap: 40px 32px;
+  }
+
+  .footer__links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+
+/* =========================================================
+    BREAKPOINT — 1200px (desktop)
+   ========================================================= */
+@media (min-width: 1200px) {
+  :root {
+    --header-h: 97px;
+  }
+
+  /* --- Header --- */
+  .site-header__inner {
+    padding: 20px 80px 20px 30px;
+    gap: 0;
+  }
+
+  .site-logo .logo-small {
+    display: none;
+  }
+
+  .site-logo .logo-large {
+    display: block;
+    width: 123px;
+    height: 57px;
+  }
+
+  .menu-toggle,
+  .site-nav__top,
+  .site-nav .donate-bone {
+    display: none;
+  }
+
+  /* popover override a floating UI box that appears when you clic*/
+  .site-nav,
+  .site-nav:popover-open {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    inset: auto;
+    overflow: visible;
+    background: none;
+  }
+
+  .site-nav__list {
+    flex-direction: row;
+    gap: 21px;
+    padding: 0;
+    margin-right: 40px;
+  }
+
+  .site-nav__link {
+    min-width: 74px;
+    min-height: 44px;
+    font-size: 0.9375rem;
+  }
+
+  .site-nav__link[aria-current="page"]::before,
+  .site-nav__link.is-section::before {
+    inset: 0;
+  }
+
+  .header-actions {
+    gap: 24px;
+  }
+
+  .header-actions .header-donate {
+    display: inline-grid;
+  }
+
+  /* --- Hero --- */
+  .hero {
+    padding-block: 72px;
+  }
+
+  .hero__inner {
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 64px;
+  }
+
+  .hero__media {
+    flex: 0 0 680px;
+  }
+
+  .hero__media img {
+    height: 624px;
+    margin-block: -53px;
+  }
+
+  .hero__text {
+    flex: 1;
+  }
+
+  /* --- Pet rows --- */
+  .pet-row {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: visible;
+  }
+
+  .help-grid {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, 1fr);
+    overflow: visible;
+  }
+
+  .success {
+    grid-template-columns: 609fr 607fr;
+  }
+
+  .success__media img {
+    height: 469px;
+  }
+
+  /* --- Adopt filters --- */
+  .filters {
+    grid-template-columns: 188px 1fr 236px;
+    align-items: start;
+    gap: 20px;
+  }
+
+  .filters__header {
+    align-self: start;
+  }
+
+  .filters .btn--orange {
+    width: 100%;
+  }
+
+  .filters__groups {
+    gap: 21px;
+  }
+
+  /* --- Profile --- */
+  .pet-overview__row {
+    grid-template-columns: 732fr 500fr;
+    align-items: start;
+  }
+
+  .about-pet {
+    grid-template-columns: 716fr 500fr;
+    gap: 64px;
+  }
+
+  /* --- Footer --- */
+  .footer__grid {
+    grid-template-columns: 300px 1fr 280px;
+    gap: 48px;
+  }
+
+  .footer__links {
+    grid-column: auto;
+    grid-row: auto;
+    grid-template-columns: repeat(3, 169px);
+    gap: 48px;
+  }
+}

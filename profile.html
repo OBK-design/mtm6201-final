@@ -107,6 +107,318 @@
 
 
 
+
+
+
+
+
+  <!-- =====================================================
+       SVG CLIP-PATH (circle mask for the pet photos)
+       Any shape or text inside a clipPath acts as a boundary so everything inside the boundary stays visible
+       ===================================================== -->
+  <svg class="visually-hidden" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="pet-circle" clipPathUnits="objectBoundingBox">
+        <circle cx="0.5" cy="0.5" r="0.5" />
+      </clipPath>
+    </defs>
+  </svg>
+
+
+  <main id="main">
+
+    <!-- =====================================================
+         PET OVERVIEW (gallery + key info)
+         ===================================================== -->
+    <section class="container pet-overview" aria-labelledby="pet-name">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="adopt.html">Adopt</a></li>
+          <li><a href="adopt.html">Find a Pet</a></li>
+          <li><a href="profile.html" aria-current="page">Max</a></li>
+        </ol>
+      </nav>
+
+      <div class="pet-overview__row">
+
+        <!-- Paw-print gallery -->
+        <ul class="pet-gallery" role="list" aria-label="Photos of Max">
+          <li class="toe-1">
+            <img src="images/pets/max-side.webp" alt="Max in profile with his mouth open, indoors." width="320" height="480">
+          </li>
+          <li class="toe-2">
+            <img src="images/pets/max-forest.webp" alt="Max sitting on a forest trail covered in autumn leaves." width="320" height="480">
+          </li>
+          <li class="toe-3">
+            <img src="images/pets/max-snow.webp" alt="Close-up of Max standing in the snow." width="327" height="479">
+          </li>
+          <li class="toe-4">
+            <img src="images/pets/max-handler.webp" alt="Max looking up at a shelter volunteer in a safety vest." width="320" height="480">
+          </li>
+          <li class="pad">
+            <!-- media controls when a image source is used and srcset will provides the diffrent resolutions -->
+            <picture>
+              <source
+                type="image/webp"
+                media="(max-width: 767px)"
+                srcset="images/pets/max-main-mobile.webp">
+              <source
+                type="image/webp"
+                srcset="images/pets/max-main-360.webp 360w,
+                        images/pets/max-main-564.webp 564w"
+                sizes="(min-width: 1200px) 351px, 48vw">
+              <img src="images/pets/max-main-564.webp" alt="Max, a fluffy black and tan shepherd mix, smiling at the camera." width="564" height="701">
+            </picture>
+          </li>
+        </ul>
+
+        <div class="pet-info">
+          <span class="chip chip--green">Available for adoption</span>
+
+          <div>
+            <h1 id="pet-name">Max</h1>
+            <p class="pet-info__subtitle">Labrador mix · Male · 2 years</p>
+          </div>
+
+          <!-- Quick facts -->
+          <dl class="facts">
+            <div class="fact"><dt>Age</dt><dd>2 years</dd></div>
+            <div class="fact"><dt>Size</dt><dd>Medium · 25 kg</dd></div>
+            <div class="fact"><dt>Sex</dt><dd>Male</dd></div>
+            <div class="fact"><dt>Location</dt><dd>Ottawa shelter</dd></div>
+          </dl>
+
+          <div class="fee-card">
+            <div class="fee-card__row">
+              <h2>Adoption fee</h2>
+              <p class="fee-card__price">$350</p>
+            </div>
+            <h3>What’s included</h3>
+            <ul class="checklist" role="list">
+              <li><img src="images/icons/check.svg" alt="" width="20" height="20">Spay / neuter surgery</li>
+              <li><img src="images/icons/check.svg" alt="" width="20" height="20">Vaccinations up to date</li>
+              <li><img src="images/icons/check.svg" alt="" width="20" height="20">Microchip</li>
+              <li><img src="images/icons/check.svg" alt="" width="20" height="20">Vet check + 30 days of pet insurance</li>
+            </ul>
+          </div>
+
+          <div class="pet-actions">
+            <a class="btn btn--blue" href="#good-to-know">Apply to adopt Max</a>
+            <a class="btn btn--outline" href="#footer">Ask about Max</a>
+          </div>
+
+          <div class="save-share">
+            <button type="button">
+              <img src="images/icons/heart.svg" alt="" width="20" height="20">
+              Save<span class="visually-hidden"> Max to favourites</span>
+            </button>
+            <button type="button">
+              <img src="images/icons/share.svg" alt="" width="20" height="20">
+              Share<span class="visually-hidden"> Max’s profile</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         ABOUT + TEMPERAMENT
+         ===================================================== -->
+    <section class="section--grey" aria-labelledby="about-title">
+      <div class="container about-pet">
+
+        <div class="about-pet__text">
+          <h2 id="about-title">About Max</h2>
+          <p>Max is a gentle, playful Labrador mix who loves long walks, fetch and belly rubs. He came to Pawsitive Futures in September 2026 after his family moved overseas.</p>
+          <p>He is house-trained, knows “sit”, “stay” and “down”, and walks well on a leash. He would do best with an active family that can give him daily exercise.</p>
+        </div>
+
+        <div class="temperament">
+          <h2>Temperament</h2>
+          <dl class="traits">
+            <div class="trait">
+              <dt>Energy level</dt>
+              <dd>
+                <span class="rating" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></span>
+                <span class="visually-hidden">4 out of 5</span>
+              </dd>
+            </div>
+            <div class="trait">
+              <dt>Good with kids</dt>
+              <dd>
+                <span class="rating" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></span>
+                <span class="visually-hidden">5 out of 5</span>
+              </dd>
+            </div>
+            <div class="trait">
+              <dt>Good with dogs</dt>
+              <dd>
+                <span class="rating" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></span>
+                <span class="visually-hidden">4 out of 5</span>
+              </dd>
+            </div>
+            <div class="trait">
+              <dt>Good with cats</dt>
+              <dd>
+                <span class="rating" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span><span></span><span></span></span>
+                <span class="visually-hidden">2 out of 5</span>
+              </dd>
+            </div>
+            <div class="trait">
+              <dt>Comfortable alone</dt>
+              <dd>
+                <span class="rating" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></span>
+                <span class="visually-hidden">3 out of 5</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         GOOD TO KNOW (accordions)
+         ===================================================== -->
+    <section class="section good-to-know" id="good-to-know" aria-labelledby="gtk-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="gtk-title">Good to know</h2>
+          <p>Health, behaviour and next steps.</p>
+        </div>
+
+        <details class="accordion" open>
+          <summary>Health record</summary>
+          <p>Vaccinated, neutered and microchipped. Last vet check: October 2026. No known allergies.</p>
+        </details>
+
+        <details class="accordion">
+          <summary>Behaviour &amp; training</summary>
+          <p>Knows basic commands and walks well on a leash. Still learning to stay calm when visitors arrive.</p>
+        </details>
+
+        <details class="accordion">
+          <summary>Ideal home</summary>
+          <p>An active household with a fenced yard and time for daily walks. Older kids are a great match.</p>
+        </details>
+
+        <details class="accordion">
+          <summary>How adoption works</summary>
+          <p>Send an application, meet Max at the shelter, then we do a short home check before he goes home with you.</p>
+        </details>
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         SIMILAR PETS
+         ===================================================== -->
+    <section class="section section--grey" aria-labelledby="similar-title">
+      <div class="container">
+        <div class="section-heading section-heading--spaced">
+          <h2 id="similar-title">You might also like</h2>
+          <p>Similar pets available now</p>
+        </div>
+
+        <ul class="pet-row" role="list">
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/luna.webp" alt="Luna, a fluffy black and tan shepherd dog, looking up at the camera." width="479" height="596" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Luna</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Luna to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Luna</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/bunda.webp" alt="Bunda, a small brown rabbit, sitting on gravel in front of tall grass." width="596" height="447" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Bunda</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Bunda to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Rabbit · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Bunda</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/hugo.webp" alt="Hugo, a red-brown retriever dog with a name tag, sitting in a forest." width="595" height="444" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Hugo</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Hugo to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Hugo</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/greg.webp" alt="Greg, a grey and white cat wearing a yellow bandana, looking happy." width="397" height="596" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Greg</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Greg to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Cat · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Greg</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+
+
+
+
+
+
+
+
   <!-- =====================================================
        FOOTER (same on every page)
        ===================================================== -->
