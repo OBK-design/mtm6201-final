@@ -104,4 +104,102 @@
       </div>
     </div>
   </header>
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <!-- =====================================================
+       FOOTER (same on every page)
+       ===================================================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <img src="images/logo-white.svg" alt="Pawsitive Futures" width="145" height="45">
+          <p>A community animal shelter helping pets find safe, loving homes.</p>
+          <ul class="socials" role="list" aria-label="Social media">
+            <li><a href="https://www.instagram.com/" aria-label="Instagram">IG</a></li>
+            <li><a href="https://www.facebook.com/" aria-label="Facebook">FB</a></li>
+            <li><a href="https://www.tiktok.com/" aria-label="TikTok">TT</a></li>
+            <li><a href="https://www.youtube.com/" aria-label="YouTube">YT</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <nav class="footer__col" aria-labelledby="footer-adopt">
+            <h2 id="footer-adopt">Adopt</h2>
+            <ul>
+              <li><a href="adopt.html">Find a Pet</a></li>
+              <li><a href="adopt.html">Adoption Process &amp; Fees</a></li>
+              <li><a href="adopt.html">After Adoption</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__col" aria-labelledby="footer-involved">
+            <h2 id="footer-involved">Get Involved</h2>
+            <ul>
+              <li><a href="index.html#ways-to-help">Volunteer</a></li>
+              <li><a href="index.html#ways-to-help">Foster</a></li>
+              <li><a href="index.html#ways-to-help">Events &amp; Workshops</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer__col">
+            <h2>Visit &amp; Contact</h2>
+            <address>
+              <span>123 Shelter Road, Ottawa</span>
+              <span>Open Tue–Sun, 11–6</span>
+              <a href="tel:+16135550199">(613) 555-0199</a>
+            </address>
+          </div>
+        </div>
+
+        <form class="newsletter" action="#" method="post">
+          <h2>Stay in the loop</h2>
+          <div class="field">
+            <label for="newsletter-email">Email</label>
+            <input class="input" type="email" id="newsletter-email" name="email" placeholder="you@email.com" autocomplete="email" required>
+          </div>
+          <button class="btn btn--orange" type="submit">
+            Subscribe
+            <img src="images/icons/paw.svg" alt="" width="17" height="15">
+          </button>
+        </form>
+
+      </div>
+
+      <p class="footer__bottom">
+        © 2026 Pawsitive Futures Animal Shelter · <a href="#footer">Privacy</a> · <a href="#footer">Accessibility</a>
+      </p>
+    </div>
+  </footer>
+ <!-- Schema.org (JSON-LD)
+       it tells the search engines what the content is -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AnimalShelter",
+    "name": "Pawsitive Futures Animal Shelter",
+    "description": "A community animal shelter helping pets find safe, loving homes.",
+    "telephone": "+1-613-555-0199",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Shelter Road",
+      "addressLocality": "Ottawa",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "openingHours": "Tu-Su 11:00-18:00"
+  }
+  </script>
 </html>
