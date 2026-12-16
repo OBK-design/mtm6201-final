@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pawsitive Futures | Ottawa Community Animal Shelter</title>
+    <meta
+      name="description"
+      content="Pawsitive Futures is an Ottawa community animal shelter. Meet the pets looking for a home, and find other ways to help."
+    />
+
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <!-- Skip link -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- =====================================================
+       HEADER + NAVIGATION (same on every page)
+       ===================================================== -->
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a
+          class="site-logo"
+          href="index.html"
+          aria-label="Pawsitive Futures home"
+        >
+          <img
+            class="logo-small"
+            src="images/logo-small.svg"
+            alt=""
+            width="82"
+            height="26"
+          />
+          <img
+            class="logo-large"
+            src="images/logo.svg"
+            alt=""
+            width="123"
+            height="57"
+          />
+        </a>
+
+        <!-- Main navigation
+           Popover elements are hidden until opened using a button with a target call -->
+        <nav class="site-nav" id="site-nav" popover aria-label="Main">
+          <div class="site-nav_top">
+            <img
+              class="logo"
+              src="images/logo-small.svg"
+              alt="Pawsitive Futures"
+              width="82"
+              height="26"
+            />
+            <button
+              class="menu-close"
+              popovertarget="site-nav"
+              popovertargetaction="hide"
+            >
+              <img src="images/icons/close.svg" alt="" width="24" height="24" />
+              <span class="visually-hidden">Close menu</span>
+            </button>
+          </div>
+
+          <ul class="site-nav__list">
+            <li><a class="site-nav_link" href="adopt.html">Adopt</a></li>
+            <li>
+              <a class="site-nav_link" href="index.html#ways-to-help"
+                >Involved</a
+              >
+            </li>
+            <li>
+              <a class="site-nav_link" href="index.html#ways-to-help">Give</a>
+            </li>
+            <li>
+              <a class="site-nav_link" href="index.html#impact">Our Impact</a>
+            </li>
+            <li><a class="site-nav_link" href="index.html#footer">About</a></li>
+          </ul>
+
+          <a class="donate-bone" href="index.html#ways-to-help">Donate</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="icon-btn" href="adopt.html#pet-search">
+            <img src="images/icons/search.svg" alt="" width="24" height="24" />
+            <span class="visually-hidden">Search pets</span>
+          </a>
+
+          <a class="donate-bone header-donate" href="index.html#ways-to-help"
+            >Donate</a
+          >
+
+          <button
+            class="menu-toggle"
+            popovertarget="site-nav"
+            popovertargetaction="show"
+          >
+            <img
+              src="images/icons/menu-icon.svg"
+              alt=""
+              width="24"
+              height="24"
+            />
+            <span class="visually-hidden">Open menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+  </body>
+</html>
