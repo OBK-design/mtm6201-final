@@ -24,7 +24,8 @@
   <body>
     <!-- Skip link -->
     <a class="skip-link" href="#main">Skip to main content</a>
-
+     <a class="skip-link" href="#results">Skip to pet results</a>
+    <a class="skip-link" href="#footer">Skip to footer</a>
     <!-- =====================================================
        HEADER + NAVIGATION (same on every page)
        ===================================================== -->
@@ -269,7 +270,7 @@
       <!-- =====================================================
          RESULTS
          ===================================================== -->
-      <section class="container results" aria-labelledby="results-title">
+     <section class="container results" id="results" aria-labelledby="results-title">
         <div class="results__toolbar">
           <h2 id="results-title">24 pets found</h2>
           <label class="visually-hidden" for="sort">Sort results</label>
@@ -280,7 +281,7 @@
           </select>
         </div>
 
-        <div class="active-filters" aria-label="Active filters">
+        <div class="active-filters" role="group" aria-label="Active filters">
           <button class="chip chip--blue" type="button">
             Dogs <span aria-hidden="true">×</span
             ><span class="visually-hidden">(remove filter)</span>
