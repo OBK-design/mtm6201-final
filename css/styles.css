@@ -38,7 +38,7 @@
    2. BASE / TYPOGRAPHY
    ========================================================= */
 
- html {
+html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--header-h);
 }
@@ -87,9 +87,6 @@ a {
   margin-bottom: 40px;
 }
 
-
-
-
 /* =========================================================
    3. ACCESSIBILITY HELPERS
 --
@@ -137,7 +134,6 @@ a {
   outline-color: var(--white);
 }
 
-
 /* =========================================================
    4. LAYOUT HELPERS
    ========================================================= */
@@ -169,8 +165,6 @@ a {
   margin-bottom: 24px;
 }
 
-
-
 /* =========================================================
    5. BUTTONS, LINKS, CHIPS, ICONS
    ========================================================= */
@@ -194,9 +188,15 @@ a {
   height: 18px;
 }
 
-.link-arrow--blue { color: var(--blue); }
-.link-arrow--white { color: var(--white); }
-.link-arrow--dark { color: var(--ink); }
+.link-arrow--blue {
+  color: var(--blue);
+}
+.link-arrow--white {
+  color: var(--white);
+}
+.link-arrow--dark {
+  color: var(--ink);
+}
 
 /* --- Solid / outline buttons --- */
 .btn {
@@ -324,8 +324,6 @@ a {
   width: 20px;
   height: 20px;
 }
-
-
 
 /* =========================================================
    6. HEADER + NAVIGATION
@@ -526,7 +524,6 @@ a {
   gap: 16px;
 }
 
-
 /* =========================================================
    8. HOME — QUICK SEARCH
    ========================================================= */
@@ -585,17 +582,78 @@ a {
   color: #555555;
 }
 
+/* =========================================================
+   10. PET CARDS + PET ROWS (used on all 3 pages)
+-------
+   ========================================================= */
+.pet-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 300px;
+  gap: 24px;
+  padding-block: 4px 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  list-style: none;
+  padding-left: 0;
+}
 
+.pet-row > li {
+  scroll-snap-align: start;
+}
 
+.pet-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--orange);
+  color: var(--white);
+}
 
+.pet-card > img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px 4px 0 0;
+}
 
+.pet-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+}
 
+.pet-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
 
+.pet-card__top h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
 
+.pet-card__meta {
+  font-size: 0.875rem;
+}
 
+.pet-card .chip {
+  align-self: flex-start;
+}
+
+.pet-card .btn--pill {
+  margin-top: 8px;
+}
 
 /* =========================================================
-   9. HOME — IMPACT
+   11. HOME — IMPACT
    ========================================================= */
 .impact {
   background-color: var(--blue);
@@ -629,9 +687,8 @@ a {
   font-size: 0.9375rem;
 }
 
-
 /* =========================================================
-   10. HOME — WAYS TO HELP
+   12. HOME — WAYS TO HELP
    ========================================================= */
 .help-grid {
   display: grid;
@@ -673,9 +730,8 @@ a {
   color: var(--text-soft);
 }
 
-
 /* =========================================================
-   11. HOME — SUCCESS STORY
+   13. HOME — SUCCESS STORY
    ========================================================= */
 .success {
   display: grid;
@@ -713,10 +769,8 @@ a {
   color: var(--text-muted);
 }
 
-
-
 /* =========================================================
-   12. PAWS DECORATION (decorative)
+   14. PAWS DECORATION (decorative)
    ========================================================= */
 .paws {
   width: 62px;
@@ -742,6 +796,175 @@ a {
 
 
 
+/* --- Good to know (accordions)
+   --- */
+.good-to-know {
+  background-color: var(--orange);
+  color: var(--white);
+  box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.good-to-know .section-heading {
+  margin-bottom: 24px;
+}
+
+.good-to-know .section-heading p {
+  color: var(--white);
+}
+
+.accordion {
+  border-bottom: 1px solid var(--border);
+}
+
+.accordion summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 14px;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion summary::after {
+  content: "";
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  background: url("../images/icons/chevron-down-white.svg") center / contain no-repeat;
+  transition: transform 0.2s ease;
+}
+
+.accordion[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.accordion p {
+  padding-bottom: 16px;
+  font-size: 0.9375rem;
+}
+
+
+
+
+
+
+/* =========================================================
+   16. FOOTER
+   ========================================================= */
+.site-footer {
+  background-color: var(--blue);
+  color: var(--white);
+  padding-block: 56px;
+}
+
+.footer__grid {
+  display: grid;
+  gap: 28px;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 300px;
+}
+
+.footer__brand p,
+.footer__col li,
+.footer__col address {
+  font-size: 0.875rem;
+}
+
+.socials {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #8c8c8c;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.footer__links {
+  display: grid;
+  gap: 28px;
+}
+
+.footer__col h2 {
+  margin-bottom: 10px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.footer__col ul {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.footer__col address {
+  display: grid;
+  gap: 10px;
+  font-style: normal;
+}
+
+.footer__col a {
+  text-decoration: none;
+}
+
+.footer__col a:hover {
+  text-decoration: underline;
+}
+
+.newsletter {
+  display: grid;
+  gap: 12px;
+  max-width: 280px;
+}
+
+.newsletter h2 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.newsletter .btn {
+  justify-self: start;
+}
+
+.footer__bottom {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 0.8125rem;
+}
+
+.footer__bottom a {
+  text-decoration: none;
+}
+
+.footer__bottom a:hover {
+  text-decoration: underline;
+}
+
 
 
 
@@ -762,7 +985,6 @@ a {
     grid-template-columns: repeat(3, 1fr);
   }
 }
-
 
 /* =========================================================
     BREAKPOINT — 768px (tablet)
@@ -841,11 +1063,31 @@ a {
     max-width: 732px;
   }
 
-  .pet-gallery .toe-1 { --x: 0%;    --y: 33.4%; --size: 26.1%; }
-  .pet-gallery .toe-2 { --x: 21.9%; --y: 6.7%;  --size: 26.1%; }
-  .pet-gallery .toe-3 { --x: 54.5%; --y: 7.1%;  --size: 26.1%; }
-  .pet-gallery .toe-4 { --x: 73.9%; --y: 37.9%; --size: 26.1%; }
-  .pet-gallery .pad   { --x: 26.1%; --y: 39.5%; --size: 48%; }
+  .pet-gallery .toe-1 {
+    --x: 0%;
+    --y: 33.4%;
+    --size: 26.1%;
+  }
+  .pet-gallery .toe-2 {
+    --x: 21.9%;
+    --y: 6.7%;
+    --size: 26.1%;
+  }
+  .pet-gallery .toe-3 {
+    --x: 54.5%;
+    --y: 7.1%;
+    --size: 26.1%;
+  }
+  .pet-gallery .toe-4 {
+    --x: 73.9%;
+    --y: 37.9%;
+    --size: 26.1%;
+  }
+  .pet-gallery .pad {
+    --x: 26.1%;
+    --y: 39.5%;
+    --size: 48%;
+  }
 
   .pet-info h1 {
     font-size: 3.25rem;
@@ -865,7 +1107,6 @@ a {
     grid-row: 2;
   }
 }
-
 
 /* =========================================================
     BREAKPOINT — 1200px (desktop)

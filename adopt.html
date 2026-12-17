@@ -110,6 +110,393 @@
 
 
 
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- =====================================================
+       HEADER + NAVIGATION (same on every page)
+       ===================================================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+
+      <a class="site-logo" href="index.html" aria-label="Pawsitive Futures home">
+        <img class="logo-small" src="images/logo-small.svg" alt="" width="82" height="26">
+        <img class="logo-large" src="images/logo.svg" alt="" width="123" height="57">
+      </a>
+
+      <!-- Main navigation -->
+      <nav class="site-nav" id="site-nav" popover aria-label="Main">
+        <div class="site-nav__top">
+          <img class="logo" src="images/logo-small.svg" alt="Pawsitive Futures" width="82" height="26">
+          <button class="menu-close" popovertarget="site-nav" popovertargetaction="hide">
+            <img src="images/icons/close.svg" alt="" width="24" height="24">
+            <span class="visually-hidden">Close menu</span>
+          </button>
+        </div>
+
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" aria-current="page" href="adopt.html">Adopt</a></li>
+          <li><a class="site-nav__link" href="index.html#ways-to-help">Involved</a></li>
+          <li><a class="site-nav__link" href="index.html#ways-to-help">Give</a></li>
+          <li><a class="site-nav__link" href="index.html#impact">Our Impact</a></li>
+          <li><a class="site-nav__link" href="index.html#footer">About</a></li>
+        </ul>
+
+        <a class="donate-bone" href="index.html#ways-to-help">Donate</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="adopt.html#pet-search">
+          <img src="images/icons/search.svg" alt="" width="24" height="24">
+          <span class="visually-hidden">Search pets</span>
+        </a>
+
+        <a class="donate-bone header-donate" href="index.html#ways-to-help">Donate</a>
+
+        <button class="menu-toggle" popovertarget="site-nav" popovertargetaction="show">
+          <img src="images/icons/menu-icon.svg" alt="" width="24" height="24">
+          <span class="visually-hidden">Open menu</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main id="main">
+
+    <!-- =====================================================
+         PAGE INTRO
+         ===================================================== -->
+    <section class="container page-intro" aria-labelledby="page-title">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="adopt.html">Adopt</a></li>
+          <li><a href="adopt.html" aria-current="page">Find a Pet</a></li>
+        </ol>
+      </nav>
+
+      <h1 id="page-title">Find a Pet</h1>
+      <p>Browse animals available for adoption right now. Use the filters to find a pet that fits your home, schedule and other pets.</p>
+
+      <!-- Banner (2 sizes) -->
+      <picture class="page-intro__banner">
+        <source
+          type="image/webp"
+          media="(min-width: 768px)"
+          srcset="images/adopt-banner-1600.webp">
+        <img
+          src="images/adopt-banner-800.webp"
+          alt="A cream-coloured dog and an orange cat sitting together on a pink sofa."
+          width="800" height="533">
+      </picture>
+
+      <form class="search-field" role="search" action="adopt.html" method="get">
+        <label class="visually-hidden" for="pet-search">Search by name or breed</label>
+        <input class="input" type="search" id="pet-search" name="q" placeholder="Search by name or breed">
+        <img src="images/icons/search.svg" alt="" width="20" height="20">
+      </form>
+    </section>
+
+
+    <!-- =====================================================
+         FILTERS
+      -----------------
+         ===================================================== -->
+    <section class="container" aria-labelledby="filters-title">
+      <form class="filters" action="adopt.html" method="get">
+
+        <div class="filters__header">
+          <h2 id="filters-title">Filters</h2>
+          <button class="text-btn" type="reset">Clear all</button>
+        </div>
+
+        <div class="filters__groups">
+          <fieldset class="filter-group">
+            <legend>Species</legend>
+              <label class="checkbox">
+                <input type="checkbox" name="species" value="cat">
+                Cats
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="species" value="rabbit">
+                Rabbits
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="species" value="dog" checked>
+                Dogs
+              </label>
+          </fieldset>
+
+          <fieldset class="filter-group">
+            <legend>Age</legend>
+              <label class="checkbox">
+                <input type="checkbox" name="age" value="baby">
+                Puppy / kitten
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="age" value="young">
+                Young
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="age" value="adult">
+                Adult
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="age" value="senior">
+                Senior
+              </label>
+          </fieldset>
+
+          <fieldset class="filter-group">
+            <legend>Size</legend>
+              <label class="checkbox">
+                <input type="checkbox" name="size" value="small">
+                Small
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="size" value="medium">
+                Medium
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="size" value="large">
+                Large
+              </label>
+          </fieldset>
+
+          <fieldset class="filter-group">
+            <legend>Lifestyle</legend>
+              <label class="checkbox">
+                <input type="checkbox" name="lifestyle" value="kids" checked>
+                Good with kids
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="lifestyle" value="pets">
+                Good with other pets
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="lifestyle" value="alone">
+                OK alone during the day
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="lifestyle" value="low-energy">
+                Low energy
+              </label>
+          </fieldset>
+        </div>
+
+        <button class="btn btn--orange" type="submit">
+          Apply filters
+          <img src="images/icons/paw.svg" alt="" width="17" height="15">
+        </button>
+      </form>
+    </section>
+
+
+    <!-- =====================================================
+         RESULTS
+         ===================================================== -->
+    <section class="container results" aria-labelledby="results-title">
+
+      <div class="results__toolbar">
+        <h2 id="results-title">24 pets found</h2>
+        <label class="visually-hidden" for="sort">Sort results</label>
+        <select class="select" id="sort" name="sort">
+          <option>Sort: Newest first</option>
+          <option>Sort: Oldest first</option>
+          <option>Sort: Name A–Z</option>
+        </select>
+      </div>
+
+      <div class="active-filters" aria-label="Active filters">
+        <button class="chip chip--blue" type="button">Dogs <span aria-hidden="true">×</span><span class="visually-hidden">(remove filter)</span></button>
+        <button class="chip chip--blue" type="button">Good with kids <span aria-hidden="true">×</span><span class="visually-hidden">(remove filter)</span></button>
+        <button class="text-btn" type="button">Clear all</button>
+      </div>
+
+      <ul class="pet-row" role="list">
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/luna.webp" alt="Luna, a fluffy black and tan shepherd dog, looking up at the camera." width="479" height="596" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Luna</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Luna to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Luna</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/rocco.webp" alt="Rocco, a brindle pit bull mix, standing in a green forest." width="397" height="596" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Rocco</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Rocco to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 3 years · Large</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Rocco</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/hugo.webp" alt="Hugo, a red-brown retriever dog with a name tag, sitting in a forest." width="595" height="444" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Hugo</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Hugo to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Hugo</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/daisy.webp" alt="Daisy, a golden spaniel with floppy ears, lying on her back in the grass." width="447" height="596" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Daisy</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Daisy to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Daisy</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+      </ul>
+
+      <ul class="pet-row" role="list">
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/mochi.webp" alt="Mochi, a cream Pomeranian, lying on a light blue background." width="596" height="397" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Mochi</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Mochi to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 1 year · Small</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Mochi</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/pepper.webp" alt="Pepper, a black and white dog with her tongue out, on a light blue background." width="396" height="595" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Pepper</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Pepper to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 4 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Pepper</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/otis.webp" alt="Otis, a black pug wearing a grey knit sweater, on a yellow background." width="447" height="596" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Otis</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Otis to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 6 years · Small</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Otis</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="pet-card">
+              <img src="images/pets/biscuit.webp" alt="Biscuit, a corgi puppy with big ears, sitting on an orange background." width="403" height="595" loading="lazy">
+              <div class="pet-card__body">
+                <div class="pet-card__top">
+                  <h3>Biscuit</h3>
+                  <button class="icon-btn" type="button" aria-label="Save Biscuit to favourites">
+                    <img src="images/icons/heart.svg" alt="" width="20" height="20">
+                  </button>
+                </div>
+                <p class="pet-card__meta">Dog · 2 years · Medium</p>
+                <span class="chip chip--outline">Available</span>
+                <a class="btn btn--pill" href="profile.html">
+                  View profile<span class="visually-hidden"> of Biscuit</span>
+                  <img src="images/icons/paw.svg" alt="" width="17" height="15">
+                </a>
+              </div>
+            </article>
+          </li>
+      </ul>
+
+      <nav class="pagination" aria-label="Results pages">
+        <ul>
+          <li><a href="adopt.html" aria-label="Previous page">‹</a></li>
+          <li><a href="adopt.html" aria-current="page" aria-label="Page 1">1</a></li>
+          <li><a href="adopt.html" aria-label="Page 2">2</a></li>
+          <li><a href="adopt.html" aria-label="Page 3">3</a></li>
+          <li><span aria-hidden="true">…</span></li>
+          <li><a href="adopt.html" aria-label="Page 8">8</a></li>
+          <li><a href="adopt.html" aria-label="Next page">›</a></li>
+        </ul>
+      </nav>
+    </section>
+
+  </main>
+
 
 
 
