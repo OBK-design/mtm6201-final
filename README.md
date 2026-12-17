@@ -11,17 +11,24 @@
 
 ## My process
 
-- First thing i built is the nav and footer as they are the same on all the pages, then i went in a worked on home page with its css with a root setup that will be reused in other sections.
-- I build the breakpoints and petcards but also asked ai to help me with the filters to make it work, then finished up with the content on each page (adopt and profile) and then went back to css to fix the styles for each page and the nav.
+- The first thing I built was the nav and footer, since they're the same on every page. Then I worked on the home page and its CSS, with a :root setup that I reused in the other sections.
+- I built the breakpoints and pet cards, and asked AI to help me with the filters to make them work. Then I finished the content on each page (adopt and profile) and went back to the CSS to fix the styles for each page and the nav.
 
 ## Challenges and how I fixed them
 
-- I had at some point a duplicate header in adopt.html and also a missing <body> in profile.html that i found using html validator
-- making the pet photos into circles with the SVG clipPath, after disccussing it in class with Adam, i found a way to make it work using the SVG idea he gave me to make my design work
+- At one point I had a duplicate header in adopt.html and a missing <body> in profile.html. I found both with the HTML validator.
+- Making the pet photos into circles with an SVG clipPath: after discussing it in class with Adam, I used his SVG idea to make my design work.
 
-## What I learned
+## How I used past feedback
+Max width on the site
+Matching opening and closing tags / using the HTML validator
+More than one skip link, and styling them with a background
+All media queries together after the mobile styles, using min-width
+<picture> with min-width media and the smallest image on the <img>
 
 ## Use of AI
+
+What it did: checked the code against my past feedback, ran the W3C validator, listed where comments were missing, and gave me this README structure with the asset and build facts filled in. I wrote the comments and the process, challenges and learning sections myself.
 
 ## Assets and resources
 

@@ -3,7 +3,7 @@
    ========================================================= */
 
 :root {
-  /* Colours */
+  /* 	Colours, font and spacing are stored once so all 3 pages match and one change updates everywhere - Header height is a variable so scroll-padding-top follows it.  */
   --blue: #2a5f9e;
   --orange: #b5541a;
   --orange-dark: #a04a16;
@@ -40,6 +40,7 @@
 
 html {
   scroll-behavior: smooth;
+  /* The sticky header would cover the section you jump to */
   scroll-padding-top: var(--header-h);
 }
 
@@ -89,7 +90,7 @@ a {
 
 /* =========================================================
    3. ACCESSIBILITY HELPERS
---
+      Three per page to different sections with white background so they can be read
    ========================================================= */
 .skip-link {
   position: absolute;
@@ -106,7 +107,7 @@ a {
 .skip-link:focus {
   top: 12px;
 }
-
+/* Text for screen readers on icon-only buttons */
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -124,7 +125,7 @@ a {
   outline-offset: 3px;
 }
 
-/* White focus ring on coloured backgrounds */
+/* White focus ring on coloured backgrounds cause the orange ring disappears on blue and orange backgrounds, so those areas get a white one */
 .site-header :focus-visible,
 .quick-search :focus-visible,
 .impact :focus-visible,
@@ -137,6 +138,7 @@ a {
 /* =========================================================
    4. LAYOUT HELPERS
    ========================================================= */
+   /* max width Content stops at 1280px so lines don't stretch forever on big screens */
 .container {
   width: 100%;
   max-width: calc(1280px + (var(--gutter) * 2));
@@ -249,7 +251,7 @@ a {
 }
 
 /* --- Bone-shaped buttons (hero)
-----
+the bone is a background on ::before so the text stays real and the shape can scale on hover without moving the text
    --- */
 .btn-bone {
   position: relative;
@@ -584,7 +586,7 @@ a {
 
 /* =========================================================
    9. PET CARDS + PET ROWS (used on all 3 pages)
--------
+    On phone and tablet the cards scroll sideways with scroll-snap  and at 1200px they become a 4-column
    ========================================================= */
 .pet-row {
   display: grid;
@@ -613,7 +615,7 @@ a {
   background-color: var(--orange);
   color: var(--white);
 }
-
+/* pet photos are all different shapes; this crops them to the same card size without stretching */
 .pet-card > img {
   width: 100%;
   height: 200px;
@@ -1014,10 +1016,9 @@ a {
   margin-top: 20px;
 }
 
-/* --- Paw-print photo gallery (SVG clip-path)
-followed your advice and use SVG to form the pet gallery, using AI to assist me through it cause i didnt know how exactly to pull it off, 
-asked : 
-   --- */
+/*  Paw-print photo gallery (SVG clip-path)
+
+followed your advice and use SVG to form the pet gallery, using AI to assist me through it cause i didnt know how exactly to pull it off,but toes and pad are placed with --x / --y / --size percentages, so the whole paw scales with aspect-ratio;  */
 .pet-gallery {
   position: relative;
   width: 100%;
